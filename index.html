@@ -24,7 +24,7 @@ textarea{min-height:64px}
 .pv{position:sticky;top:8px}
 canvas{width:100%;border-radius:14px;box-shadow:0 6px 20px #0003;display:block;background:#ddd}
 .row{display:flex;gap:8px}.row>*{flex:1}
-</style></head><body>
+</style><link rel="manifest" href="./manifest.json"></head><body>
 <header><h1>💌 تهنئتي</h1><small>اكتب الاسم، اختار المناسبة، حمّل الكارت وابعته واتساب</small></header>
 <div class="wrap">
 <section class="panel">
@@ -91,4 +91,15 @@ $("dl").onclick=function(){blob(function(b){var a=document.createElement("a");a.
 $("sh").onclick=function(){blob(function(b){var f=new File([b],"tahnea.png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).catch(function(){});else $("dl").click()})};
 $("wa").href="https://wa.me/?text="+encodeURIComponent("اعمل كروت تهنئة بالاسم مجاناً: https://mohamedelsayed16399-bit.github.io/tahnea-cards/");
 $("msg").value=S.m;ui();draw();
-</script></body></html>
+</script><!-- muse-fix: زر تثبيت التطبيق (beforeinstallprompt + تعليمات يدوية عربية) -->
+<button id="pwa-install-btn" hidden>تثبيت التطبيق</button>
+<div id="pwa-install-help" hidden>
+  <p><strong>تثبيت يدوي:</strong></p>
+  <ul>
+    <li>أندرويد (Chrome): قائمة ⋮ ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</li>
+    <li>آيفون (Safari): زر المشاركة ← «إضافة إلى الشاشة الرئيسية».</li>
+    <li>كمبيوتر (Chrome/Edge): أيقونة التثبيت في شريط العنوان ← «تثبيت».</li>
+  </ul>
+</div>
+<script src="./install.js" defer></script>
+</body></html>
