@@ -24,7 +24,11 @@ textarea{min-height:64px}
 .pv{position:sticky;top:8px}
 canvas{width:100%;border-radius:14px;box-shadow:0 6px 20px #0003;display:block;background:#ddd}
 .row{display:flex;gap:8px}.row>*{flex:1}
-</style><link rel="manifest" href="./manifest.json"></head><body>
+</style><link rel="manifest" href="./manifest.json"><style>/* simfix-2026-12-06 tap targets: min touch size 44x44px (simulation #5) */
+button,[role="button"],input[type="button"],input[type="submit"],input[type="reset"]{min-height:44px;min-width:44px}
+</style><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+</head><body>
 <header><h1>💌 تهنئتي</h1><small>اكتب الاسم، اختار المناسبة، حمّل الكارت وابعته واتساب</small></header>
 <div class="wrap">
 <section class="panel">
